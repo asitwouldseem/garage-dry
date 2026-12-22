@@ -2879,6 +2879,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 139.7) (xy 179.07 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bb085bd-d17c-400e-8a15-2b14989e73bf")
+	)
+	(wire
+		(pts
 			(xy 240.03 53.34) (xy 240.03 41.91)
 		)
 		(stroke
@@ -2919,13 +2929,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 134.62) (xy 182.88 144.78)
+			(xy 182.88 144.78) (xy 182.88 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b06b556b-240d-4181-9497-e6be71364ad3")
+		(uuid "afea9941-0589-4c89-a0b9-c9596039eb90")
 	)
 	(wire
 		(pts
@@ -3106,16 +3116,6 @@
 			(type default)
 		)
 		(uuid "fb7bff49-c28e-4d9f-9c4b-5b10588288f4")
-	)
-	(wire
-		(pts
-			(xy 179.07 134.62) (xy 182.88 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc229509-6ac9-4897-9b48-4f6648b6268c")
 	)
 	(global_label "TRIGGER"
 		(shape input)
@@ -4107,85 +4107,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 173.99 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "54cd8177-50de-48f1-8621-9d4b59125080")
-		(property "Reference" "J1"
-			(at 173.99 127.762 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DOOR OPENER"
-			(at 173.99 130.302 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 173.99 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 173.99 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b396f02-7e82-4692-8ea6-89f48103e75e")
-		)
-		(pin "2"
-			(uuid "1f898c9a-a21f-471c-886d-a9de3759404f")
-		)
-		(instances
-			(project "garage-dry"
-				(path "/df162629-72cd-4fd0-81f3-1cd73d8115fe"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 187.96 66.04 270)
 		(unit 1)
@@ -4770,6 +4691,86 @@
 			(project "garage-dry"
 				(path "/df162629-72cd-4fd0-81f3-1cd73d8115fe"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 173.99 139.7 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a41aed3f-db74-4cd4-a5b7-f493b6d8bf21")
+		(property "Reference" "J1"
+			(at 173.99 131.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DOOR OPENER"
+			(at 173.99 133.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+			(at 173.99 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 173.99 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c17f272-ed37-4572-95cb-5a2261cdf97b")
+		)
+		(pin "2"
+			(uuid "5861e8ef-7d3e-4ccd-8c73-df69181367b4")
+		)
+		(instances
+			(project "garage-dry"
+				(path "/df162629-72cd-4fd0-81f3-1cd73d8115fe"
+					(reference "J1")
 					(unit 1)
 				)
 			)

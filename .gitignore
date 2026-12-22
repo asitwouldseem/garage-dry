@@ -44,3 +44,4 @@ fp-info-cache
 /libraries
 .DS_Store
 garage-dry.kicad_dru
+/production
