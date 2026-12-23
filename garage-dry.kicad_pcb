@@ -4054,7 +4054,7 @@
 		)
 	)
 	(gr_text "SIMPLE GARAGE \nDOOR OPENER\nCAMERON-MORGAN.COM \nV2.2"
-		(at 180.45 84.35 270)
+		(at 180.45 83.45 270)
 		(layer "B.SilkS")
 		(uuid "f329b98e-f115-47c8-b3fc-3eab5eeee684")
 		(effects
