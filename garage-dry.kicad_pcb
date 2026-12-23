@@ -3987,17 +3987,6 @@
 		(layer "Edge.Cuts")
 		(uuid "0337b054-a487-4ec1-b705-da3901778987")
 	)
-	(gr_text "SIMPLE GARAGE \nDOOR OPENER\nCAMERON-MORGAN.COM \nV2.2"
-		(at 180.7 84.4 90)
-		(layer "B.SilkS")
-		(uuid "f329b98e-f115-47c8-b3fc-3eab5eeee684")
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "+5V"
 		(at 129.95 92.75 270)
 		(layer "B.SilkS")
@@ -4062,6 +4051,17 @@
 				(size 1.2 1.2)
 			)
 			(justify left mirror)
+		)
+	)
+	(gr_text "SIMPLE GARAGE \nDOOR OPENER\nCAMERON-MORGAN.COM \nV2.2"
+		(at 180.45 84.35 270)
+		(layer "B.SilkS")
+		(uuid "f329b98e-f115-47c8-b3fc-3eab5eeee684")
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify mirror)
 		)
 	)
 	(segment
