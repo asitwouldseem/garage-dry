@@ -3966,8 +3966,8 @@
 		(embedded_fonts no)
 	)
 	(gr_rect
-		(start 175.45 72)
-		(end 185.55 95.9)
+		(start 175.65 68.4)
+		(end 185.75 92.3)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -4020,7 +4020,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "TRIG."
+	(gr_text "TRG."
 		(at 143.05 67.65 270)
 		(layer "B.SilkS")
 		(uuid "8d95091d-ee6f-438c-950e-baaa56033aeb")
@@ -4031,7 +4031,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "ECHO"
+	(gr_text "ECH."
 		(at 145.65 67.65 270)
 		(layer "B.SilkS")
 		(uuid "7a6a6a4e-0287-48df-860a-84da5e198837")
@@ -4054,7 +4054,7 @@
 		)
 	)
 	(gr_text "SIMPLE GARAGE \nDOOR OPENER\nCAMERON-MORGAN.COM \nV2.2"
-		(at 180.45 83.45 270)
+		(at 180.65 79.85 270)
 		(layer "B.SilkS")
 		(uuid "f329b98e-f115-47c8-b3fc-3eab5eeee684")
 		(effects
