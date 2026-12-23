@@ -832,7 +832,7 @@
 				)
 			)
 		)
-		(property "Value" "DOOR OPENER"
+		(property "Value" "OPENER"
 			(at 1.25 5.05 0)
 			(layer "F.SilkS")
 			(uuid "d011566d-63db-43c2-8490-c93e6fc19429")

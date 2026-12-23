@@ -3980,7 +3980,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CONTACT"
+		(property "Value" "SENSOR"
 			(at 250.19 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5130,7 @@
 				)
 			)
 		)
-		(property "Value" "DOOR OPENER"
+		(property "Value" "DOOR"
 			(at 173.99 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
