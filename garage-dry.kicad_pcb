@@ -832,7 +832,7 @@
 				)
 			)
 		)
-		(property "Value" "OPENER"
+		(property "Value" "DOOR"
 			(at 1.25 5.05 0)
 			(layer "F.SilkS")
 			(uuid "d011566d-63db-43c2-8490-c93e6fc19429")
@@ -1973,7 +1973,7 @@
 				)
 			)
 		)
-		(property "Value" "CONTACT"
+		(property "Value" "SENSOR"
 			(at 1.25 5.05 0)
 			(layer "F.SilkS")
 			(uuid "337746f5-0769-4020-af31-e9498ba64f75")
